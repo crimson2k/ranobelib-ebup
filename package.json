@@ -1,0 +1,41 @@
+{
+  "name": "ranobelib-epub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ranobelib": "dist/main.js"
+  },
+  "scripts": {
+    "dev": "tsx src/main.tsx",
+    "build": "node esbuild.config.mjs",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format ."
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.5.1",
+      "onFail": "download"
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.13",
+    "@types/node": "^24.13.5",
+    "@types/react": "^19.3.3",
+    "esbuild": "0.28.2",
+    "tsx": "^4.23.13",
+    "typescript": "7.0.2"
+  },
+  "dependencies": {
+    "@inkjs/ui": "^2.0.0",
+    "ink": "^8.0.0",
+    "jszip": "^3.10.2",
+    "node-html-parser": "^9.0.7",
+    "react": "^19.3.1"
+  }
+}
